@@ -1,0 +1,65 @@
+let mysql = require("mysql2")
+
+let db = mysql.createPool(
+    {
+        host:"localhost",
+        user:"root",
+        password:"",
+        database:"tb_usuarios"
+    }
+)
+
+//Requisição do express para criar a api:
+const express= require("express");
+const api=express();
+
+api.use(express.json())
+
+api.post('/api/usuarios/inserirdados',(pedido,resposta)=>{
+    try {
+        
+    let {nome,email,idade} = pedido.body;
+    guardarUsuarios(nome,email,idade)
+    resposta.json({mensagem:"DADOS INSERIDO COM SUCESSO:"})
+
+
+    } catch (error) {
+        console.log('Ouve erro: '+ error)
+    }
+    
+})
+
+api.post('/api/usuarios/inserirdados', (req,res) =>{
+    const {nome,email,idade}=req.body;
+})
+
+
+
+api.listen(3000, ()=>{
+    console.log("OUVINDO NA PORTA 3000")
+
+})
+
+
+//Funções da base de dados:
+function guardarUsuarios(nome,email,idade){
+
+    try {
+            //Escrever a consulta a ser feita
+            db.query("insert into usuarios( nome, email, idade) values (?, ?, ?)",[nome,email,idade], (erro, result)=>{
+
+                            if(erro){
+                                console.log("Deu errado "+erro)
+                            }
+                            else{
+                                console.log("Inserido com sucesso ")
+                            }
+
+                        }
+            )
+
+            } catch (error) {
+                console.log("Erro ao salvar usuário:  "+ error)
+            }
+
+}

@@ -1,0 +1,166 @@
+
+
+#capa{
+
+    background-image:url("eficiencia-energetica-post.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 350px;
+}
+
+:root{
+       --cor-primaria: #079f28;
+}
+h2{
+    color:var(--cor-primaria);
+}
+h1{
+    color:var(--cor-primaria);
+}
+
+input,select{
+    color: gray;
+    font-weight: bold;
+    height: 20px;
+}
+
+.bloco {
+    display: flex;
+    gap: 15px;
+    margin-top:25px;
+    border-bottom: 2px solid black;
+    padding: 5px 0 15px 0;
+    margin:0 100px 0 100px;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width:600px;
+}
+
+@media (min-width:40px) and (max-width:768px){
+
+
+.bloco {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+    padding: 0;
+    margin:0 10px 0 10px;
+}
+
+
+
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+div#terminar{
+    margin:1px 10px 0 0;
+     display: flex;
+     gap: 10px;
+
+}
+
+    button{
+        cursor:pointer;
+        background-color: white;
+        border-radius: 9px;
+        border:2px solid green;
+        color:#079f28;
+        padding:13px;
+    }
+    button:hover{
+        
+        background-color: green;
+        color: azure;
+    }
+
+    .tabela-container {
+      overflow-x: auto;   /* ativa rolagem horizontal */
+   
+      margin: 20px;
+      border: 2px solid #4caf50;
+      border-radius: 6px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 1000px; /* largura maior para forçar scroll */
+    }
+
+    th, td {
+      border: 1px solid #2e7d32; /* verde escuro */
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #4caf50; /* verde mais vivo */
+      color: white;
+    }
+    
+    tr:hover {
+      background-color: #a5d6a7; /* verde médio ao passar o mouse */
+    }
+
+
+
+    div#btnSalvarEVerProjecto{
+        margin: 2px 95px 10px 95px;
+        display:flex;
+        justify-content: space-between;
+    }
+
+    .acaoTB{
+        background-color: red;
+    }
+
+
+     .login-container {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+      border: 2px solid #4caf50;
+
+
+      
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #4caf50;
+      border-radius: 4px;
+    }
+    input:focus {
+      outline: none;
+      border-color: #2e7d32;
+      box-shadow: 0 0 5px #81c784;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    }
+
+
+    div#Login{
+        display: flex;
+        align-items: center;
+        padding-top: 40px;
+        justify-content: center;
+    }
